@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tassos Sapalidis</title>
+  <meta name="description" content="Tassos Sapalidis: data scientist working on machine learning, measurement, and integrity.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>Tassos Sapalidis</h1>
+      <p class="tagline">Data scientist. Machine learning, measurement, and statistics.</p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I'm a data scientist based in San Francisco. At Meta I've worked on integrity and responsible AI,
+        building ways to measure the harm that content moderation prevents and testing ranking models for bias.
+        Before that I priced Medicare Supplement insurance as an actuarial analyst at Cigna.
+        I studied statistics and data science at Stanford and applied math and economics at Brown.
+      </p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Data Scientist, Meta</h3>
+          <span class="when">May 2022 – present</span>
+        </div>
+        <p class="sub">Central Integrity · San Francisco, CA</p>
+        <ul>
+          <li>Built a harm measurement framework for evaluating the impact of content moderation on Facebook and Instagram, including evaluating ML models that predict content severity and virality.</li>
+          <li>Led work to improve harm measurement of user takedowns, generating real-time calibrated classifier scores and extrapolating short-term virality predictions to longer windows.</li>
+          <li>Designed a sampling strategy to log tens of TB of data per day while supporting all future uses of that data.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Data Science Intern, Meta</h3>
+          <span class="when">Jun 2021 – Sep 2021</span>
+        </div>
+        <p class="sub">Responsible AI · Menlo Park, CA</p>
+        <ul>
+          <li>Developed a methodology to detect algorithmic bias in Facebook app tab distribution with respect to users' protected classes, using holdout experiments and causal inference.</li>
+          <li>Wrote and optimized SQL over tables covering more than two billion users.</li>
+          <li>Shared results in an internal memo and leadership reviews, leading to product changes and deprecations.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Senior Actuarial Analyst, Cigna</h3>
+          <span class="when">Jul 2018 – Jul 2020</span>
+        </div>
+        <p class="sub">Medicare Supplement Pricing · Austin, TX</p>
+        <ul>
+          <li>Developed a methodology for setting base claim costs from historical experience, used to price over 100,000 policies.</li>
+          <li>Built a new Medicare Supplement pricing model ahead of the MACRA legislation.</li>
+          <li>Managed an intern who automated financial projections for regulatory filings.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Political bias detector</h3>
+          <p>A Chrome extension backed by a fine-tuned transformer that flags political bias in the articles you read.</p>
+          <p class="tags">JavaScript · PyTorch · Hugging Face · GCP</p>
+        </article>
+        <article class="card">
+          <h3>Traffic prediction with graph neural networks</h3>
+          <p>A GNN that predicts traffic speed across the Los Angeles metro area, plus a tutorial on how to build one.</p>
+          <p class="tags">PyTorch · GCP</p>
+        </article>
+        <article class="card">
+          <h3>Text generation GAN</h3>
+          <p>A GAN trained to write sentences in the style of a corpus of fiction stories.</p>
+          <p class="tags">TensorFlow · AWS</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <article class="item">
+        <div class="item-head">
+          <h3>M.S. Statistics (Data Science), Stanford University</h3>
+          <span class="when">2020 – 2022</span>
+        </div>
+      </article>
+      <article class="item">
+        <div class="item-head">
+          <h3>B.S. Applied Mathematics–Economics, Brown University</h3>
+          <span class="when">2014 – 2018</span>
+        </div>
+        <p class="sub">Magna Cum Laude · Phi Beta Kappa</p>
+      </article>
+
+      <h2 class="skills-h">Skills</h2>
+      <p><strong>Languages:</strong> Python, C++, SQL, JavaScript, Java, R, Scala</p>
+      <p><strong>Tools:</strong> PyTorch, TensorFlow, Pandas, NumPy, Matplotlib, D3</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        <a href="https://github.com/tassossapalidis">GitHub</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>© <span id="year">2026</span> Tassos Sapalidis</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
