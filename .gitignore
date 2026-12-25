@@ -1,0 +1,6 @@
+# other people's artwork, for private reference only
+research/
+references.html
+# third-party skills, restorable from skills-lock.json
+.claude/skills/
+.DS_Store

@@ -4,131 +4,177 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tassos Sapalidis</title>
-  <meta name="description" content="Tassos Sapalidis: data scientist working on machine learning, measurement, and integrity.">
+  <meta name="description" content="Tassos Sapalidis is a machine learning engineer at Snap, previously at Meta, working on AI safety for social media platforms.">
+  <meta name="theme-color" content="#08060F">
+  <link rel="icon" href="assets/mark/favicon.svg">
+  <link rel="preload" href="assets/fonts/Texturina.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/palette.css">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="assets/ornament/runner-grid.js" defer></script>
+  <script src="site.js" defer></script>
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <h1>Tassos Sapalidis</h1>
-      <p class="tagline">Data scientist. Machine learning, measurement, and statistics.</p>
-      <nav>
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
+  <a class="skip" href="#bio">Skip to content</a>
+
+  <div class="page">
+    <header class="bar">
+      <a class="logo" href="#top" aria-label="Tassos Sapalidis, back to top"><img src="assets/mark/logo.svg" alt="" width="36" height="36"></a>
+      <nav aria-label="Sections">
+        <a href="#bio"><img src="assets/icons/bio.svg" alt="" width="19" height="19">Bio</a>
+        <a href="#work"><img src="assets/icons/work.svg" alt="" width="19" height="19">Work</a>
+        <a href="#contact"><img src="assets/icons/contact.svg" alt="" width="19" height="19">Contact</a>
       </nav>
+    </header>
+
+    <div class="rug" aria-hidden="true">
+      <canvas></canvas>
+      <noscript><img src="assets/ornament/runner.png" alt=""></noscript>
     </div>
-  </header>
 
-  <main class="wrap">
-    <section id="about">
-      <h2>About</h2>
-      <p>
-        I'm a data scientist based in San Francisco. At Meta I've worked on integrity and responsible AI,
-        building ways to measure the harm that content moderation prevents and testing ranking models for bias.
-        Before that I priced Medicare Supplement insurance as an actuarial analyst at Cigna.
-        I studied statistics and data science at Stanford and applied math and economics at Brown.
-      </p>
-    </section>
+    <main>
+      <section id="bio">
+        <h1>Tassos Sapalidis</h1>
+        <p class="headline">Machine Learning Engineer <span>at Snap | Ex-Meta</span></p>
+        <p>
+          I work on AI safety for social media platforms. I train models that look at text, images, video, and audio
+          together to find harmful content, and I make them cheap enough to run on everything people upload.
+        </p>
+        <p>
+          Lately that means fine-tuning and evaluating open source multimodal models. I've also turned my models into
+          tools that other teams use to build their own.
+        </p>
+        <p>
+          I do almost all of my coding, experimentation, and research with AI agents, and I keep up to date with best
+          practices in agentic engineering.
+          The tools change every few months, so I try new ones as they come out. I'm currently a huge fan of
+          <a href="https://github.com/cursor/plugins/tree/main/pstack">pstack</a>,
+          <a href="https://github.com/poteto/brainmaxxing">brainmaxxing</a>, Matt Pocock's
+          <a href="https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling">grilling</a>, and
+          <a href="https://github.com/Graphify-Labs/graphify">Graphify</a>.
+          For modeling, I like Andrej Karpathy's <a href="https://github.com/karpathy/autoresearch">autoresearch</a> for
+          running experiments and <a href="https://github.com/huggingface/skills">Hugging Face's skills</a> for
+          fine-tuning and RL. I love creating and optimizing skills that
+          shape how my agents write, so it fits the use case, the audience, and my own personal style.
+        </p>
+      </section>
 
-    <section id="experience">
-      <h2>Experience</h2>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>Data Scientist, Meta</h3>
-          <span class="when">May 2022 – present</span>
+      <section id="work">
+        <h2><img class="weave" src="assets/icons/work.svg" alt="" width="57" height="57">Work</h2>
+        <div class="jobs">
+          <article>
+            <img src="assets/icons/safety.svg" alt="" width="57" height="57">
+            <div>
+              <h3>Machine Learning Engineer, Snap</h3>
+              <p>Safety Engineering</p>
+            </div>
+            <p class="when">Dec 2025 to present</p>
+          </article>
+          <article>
+            <img src="assets/icons/ads.svg" alt="" width="57" height="57">
+            <div>
+              <h3>Machine Learning Engineer, Meta</h3>
+              <p>Safe Ads Experiences</p>
+            </div>
+            <p class="when">Aug 2023 to Nov 2025</p>
+          </article>
+          <article>
+            <img src="assets/icons/investigate.svg" alt="" width="57" height="57">
+            <div>
+              <h3>Data Scientist, Meta</h3>
+              <p>Cross-Meta Integrity</p>
+            </div>
+            <p class="when">May 2022 to Aug 2023</p>
+          </article>
+          <article>
+            <img src="assets/icons/fairness.svg" alt="" width="57" height="57">
+            <div>
+              <h3>Data Science Intern, Meta</h3>
+              <p>Responsible AI</p>
+            </div>
+            <p class="when">May 2021 to Aug 2021</p>
+          </article>
+          <article>
+            <img src="assets/icons/health.svg" alt="" width="57" height="57">
+            <div>
+              <h3>Senior Actuarial Analyst, Cigna</h3>
+              <p>Medicare Supplement Pricing</p>
+            </div>
+            <p class="when">Jul 2018 to Jul 2020</p>
+          </article>
         </div>
-        <p class="sub">Central Integrity · San Francisco, CA</p>
-        <ul>
-          <li>Built a harm measurement framework for evaluating the impact of content moderation on Facebook and Instagram, including evaluating ML models that predict content severity and virality.</li>
-          <li>Led work to improve harm measurement of user takedowns, generating real-time calibrated classifier scores and extrapolating short-term virality predictions to longer windows.</li>
-          <li>Designed a sampling strategy to log tens of TB of data per day while supporting all future uses of that data.</li>
-        </ul>
-      </article>
 
-      <article class="item">
-        <div class="item-head">
-          <h3>Data Science Intern, Meta</h3>
-          <span class="when">Jun 2021 – Sep 2021</span>
+        <h3 class="group">Past ML Projects</h3>
+        <div class="projects">
+          <article>
+            <img src="assets/icons/traffic.svg" alt="" width="57" height="57">
+            <div>
+              <h4><a href="https://medium.com/stanford-cs224w/predicting-evolution-of-dynamic-graphs-7688eca1daf8">Traffic prediction with graph neural networks</a></h4>
+              <p>A GNN that predicts traffic speed across the Los Angeles metro area, plus a tutorial on how to build one.</p>
+            </div>
+          </article>
+          <article>
+            <img src="assets/icons/book.svg" alt="" width="57" height="57">
+            <div>
+              <h4><a href="https://cs230.stanford.edu/projects_winter_2021/reports/70709277.pdf">Text generation GAN</a></h4>
+              <p>A GAN trained to write sentences in the style of a corpus of fiction stories. Recognized as an <strong>Outstanding Project</strong> in Andrew Ng's Deep Learning course at Stanford.</p>
+            </div>
+          </article>
+          <article>
+            <img src="assets/icons/news.svg" alt="" width="57" height="57">
+            <div>
+              <h4><a href="https://goofy-toast-98c.notion.site/Polarity-Political-Bias-Detection-in-News-Articles-486cf3e4c6fa43c4aa3528f07e19a86e">Political bias detector</a></h4>
+              <p>A Chrome extension backed by a fine-tuned transformer that flags political bias in the articles you read.</p>
+            </div>
+          </article>
         </div>
-        <p class="sub">Responsible AI · Menlo Park, CA</p>
-        <ul>
-          <li>Developed a methodology to detect algorithmic bias in Facebook app tab distribution with respect to users' protected classes, using holdout experiments and causal inference.</li>
-          <li>Wrote and optimized SQL over tables covering more than two billion users.</li>
-          <li>Shared results in an internal memo and leadership reviews, leading to product changes and deprecations.</li>
-        </ul>
-      </article>
 
-      <article class="item">
-        <div class="item-head">
-          <h3>Senior Actuarial Analyst, Cigna</h3>
-          <span class="when">Jul 2018 – Jul 2020</span>
+        <h3 class="group">Education</h3>
+        <div class="projects">
+          <article>
+            <img src="assets/icons/palm.svg" alt="" width="57" height="57">
+            <div>
+              <h4>Stanford University</h4>
+              <p>M.S. Statistics (Data Science)</p>
+              <p class="made">2020 to 2022</p>
+            </div>
+          </article>
+          <article>
+            <img src="assets/icons/gates.svg" alt="" width="57" height="57">
+            <div>
+              <h4>Brown University</h4>
+              <p>B.S. Applied Mathematics–Economics</p>
+              <p>Magna Cum Laude, Phi Beta Kappa</p>
+              <p class="made">2014 to 2018</p>
+            </div>
+          </article>
         </div>
-        <p class="sub">Medicare Supplement Pricing · Austin, TX</p>
-        <ul>
-          <li>Developed a methodology for setting base claim costs from historical experience, used to price over 100,000 policies.</li>
-          <li>Built a new Medicare Supplement pricing model ahead of the MACRA legislation.</li>
-          <li>Managed an intern who automated financial projections for regulatory filings.</li>
-        </ul>
-      </article>
-    </section>
+      </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Political bias detector</h3>
-          <p>A Chrome extension backed by a fine-tuned transformer that flags political bias in the articles you read.</p>
-          <p class="tags">JavaScript · PyTorch · Hugging Face · GCP</p>
-        </article>
-        <article class="card">
-          <h3>Traffic prediction with graph neural networks</h3>
-          <p>A GNN that predicts traffic speed across the Los Angeles metro area, plus a tutorial on how to build one.</p>
-          <p class="tags">PyTorch · GCP</p>
-        </article>
-        <article class="card">
-          <h3>Text generation GAN</h3>
-          <p>A GAN trained to write sentences in the style of a corpus of fiction stories.</p>
-          <p class="tags">TensorFlow · AWS</p>
-        </article>
-      </div>
-    </section>
+      <section id="contact">
+        <h2><img class="weave" src="assets/icons/contact.svg" alt="" width="57" height="57">Contact</h2>
+        <p>Send me a note here, email <a href="mailto:tassos@kilimilabs.com">tassos@kilimilabs.com</a>, or find me on <a href="https://www.linkedin.com/in/tassossapalidis">LinkedIn</a> or <a href="https://github.com/tassossapalidis">GitHub</a>.</p>
+        <!-- Set data-endpoint to a form service URL to make this send. -->
+        <!-- Web3Forms emails each message to the address its access key was made for. The key is meant to be public. -->
+        <form method="post" action="https://api.web3forms.com/submit">
+          <input type="hidden" name="access_key" value="2b50f153-1ee8-4849-83e4-8aac097e7dfe">
+          <input type="hidden" name="subject" value="New message from tassos.ai">
+          <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+          <div class="pair">
+            <label>Name <input name="name" autocomplete="name" required></label>
+            <label>Email <input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <label>Message <textarea name="message" rows="5" required></textarea></label>
+          <button type="submit">Send message</button>
+          <p class="status" role="status"></p>
+        </form>
+      </section>
 
-    <section id="education">
-      <h2>Education</h2>
-      <article class="item">
-        <div class="item-head">
-          <h3>M.S. Statistics (Data Science), Stanford University</h3>
-          <span class="when">2020 – 2022</span>
-        </div>
-      </article>
-      <article class="item">
-        <div class="item-head">
-          <h3>B.S. Applied Mathematics–Economics, Brown University</h3>
-          <span class="when">2014 – 2018</span>
-        </div>
-        <p class="sub">Magna Cum Laude · Phi Beta Kappa</p>
-      </article>
-
-      <h2 class="skills-h">Skills</h2>
-      <p><strong>Languages:</strong> Python, C++, SQL, JavaScript, Java, R, Scala</p>
-      <p><strong>Tools:</strong> PyTorch, TensorFlow, Pandas, NumPy, Matplotlib, D3</p>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>
-        <a href="https://github.com/tassossapalidis">GitHub</a>
-      </p>
-    </section>
-  </main>
-
-  <footer class="wrap">
-    <p>© <span id="year">2026</span> Tassos Sapalidis</p>
-  </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+      <footer>
+        <div class="strip"></div>
+        <p>© <span id="year">2026</span> Tassos Sapalidis</p>
+      </footer>
+    </main>
+  </div>
 </body>
 </html>
