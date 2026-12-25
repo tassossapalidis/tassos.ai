@@ -7,9 +7,10 @@
   <meta name="description" content="Tassos Sapalidis is a machine learning engineer at Snap, previously at Meta, working on AI safety for social media platforms.">
   <meta name="theme-color" content="#08060F">
   <link rel="icon" href="assets/mark/favicon.svg">
-  <link rel="preload" href="assets/fonts/Texturina.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/AlegreyaSans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/AlegreyaSans-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/palette.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   <script>document.documentElement.classList.add('js')</script>
   <script src="assets/ornament/runner-grid.js" defer></script>
   <script src="site.js" defer></script>
@@ -21,9 +22,9 @@
     <header class="bar">
       <a class="logo" href="#top" aria-label="Tassos Sapalidis, back to top"><img src="assets/mark/logo.svg" alt="" width="36" height="36"></a>
       <nav aria-label="Sections">
-        <a href="#bio"><img src="assets/icons/bio.svg" alt="" width="19" height="19">Bio</a>
-        <a href="#work"><img src="assets/icons/work.svg" alt="" width="19" height="19">Work</a>
-        <a href="#contact"><img src="assets/icons/contact.svg" alt="" width="19" height="19">Contact</a>
+        <a href="#bio">Bio</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
       </nav>
     </header>
 
@@ -36,7 +37,7 @@
       <section id="bio">
         <h1>Tassos Sapalidis</h1>
         <p class="headline">Machine Learning Engineer <span>at Snap | Ex-Meta</span></p>
-        <p>
+        <p class="lead">
           I work on AI safety for social media platforms. I train models that look at text, images, video, and audio
           together to find harmful content, and I make them cheap enough to run on everything people upload.
         </p>
@@ -52,6 +53,8 @@
           <a href="https://github.com/poteto/brainmaxxing">brainmaxxing</a>, Matt Pocock's
           <a href="https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling">grilling</a>, and
           <a href="https://github.com/Graphify-Labs/graphify">Graphify</a>.
+        </p>
+        <p>
           For modeling, I like Andrej Karpathy's <a href="https://github.com/karpathy/autoresearch">autoresearch</a> for
           running experiments and <a href="https://github.com/huggingface/skills">Hugging Face's skills</a> for
           fine-tuning and RL. I love creating and optimizing skills that
@@ -61,9 +64,9 @@
 
       <section id="work">
         <h2><img class="weave" src="assets/icons/work.svg" alt="" width="57" height="57">Work</h2>
-        <div class="jobs">
+        <div class="rows">
           <article>
-            <img src="assets/icons/safety.svg" alt="" width="57" height="57">
+            <img src="assets/icons/safety.svg" alt="" width="38" height="38">
             <div>
               <h3>Machine Learning Engineer, Snap</h3>
               <p>Snapchat Safety Engineering</p>
@@ -71,7 +74,7 @@
             <p class="when">Dec 2025 to present</p>
           </article>
           <article>
-            <img src="assets/icons/ads.svg" alt="" width="57" height="57">
+            <img src="assets/icons/ads.svg" alt="" width="38" height="38">
             <div>
               <h3>Machine Learning Engineer, Meta</h3>
               <p>Safe Ads Experiences</p>
@@ -79,7 +82,7 @@
             <p class="when">Aug 2023 to Nov 2025</p>
           </article>
           <article>
-            <img src="assets/icons/investigate.svg" alt="" width="57" height="57">
+            <img src="assets/icons/investigate.svg" alt="" width="38" height="38">
             <div>
               <h3>Data Scientist, Meta</h3>
               <p>Cross-Meta Integrity</p>
@@ -87,7 +90,7 @@
             <p class="when">May 2022 to Aug 2023</p>
           </article>
           <article>
-            <img src="assets/icons/fairness.svg" alt="" width="57" height="57">
+            <img src="assets/icons/fairness.svg" alt="" width="38" height="38">
             <div>
               <h3>Data Science Intern, Meta</h3>
               <p>Responsible AI</p>
@@ -95,7 +98,7 @@
             <p class="when">May 2021 to Aug 2021</p>
           </article>
           <article>
-            <img src="assets/icons/health.svg" alt="" width="57" height="57">
+            <img src="assets/icons/health.svg" alt="" width="38" height="38">
             <div>
               <h3>Senior Actuarial Analyst, Cigna</h3>
               <p>Medicare Supplement Pricing</p>
@@ -104,49 +107,49 @@
           </article>
         </div>
 
-        <h3 class="group">Past ML Projects</h3>
-        <div class="projects">
+        <h2 class="group">Past ML Projects</h2>
+        <div class="rows">
           <article>
-            <img src="assets/icons/traffic.svg" alt="" width="57" height="57">
+            <img src="assets/icons/traffic.svg" alt="" width="38" height="38">
             <div>
-              <h4><a href="https://medium.com/stanford-cs224w/predicting-evolution-of-dynamic-graphs-7688eca1daf8">Traffic prediction with graph neural networks</a></h4>
+              <h3><a href="https://medium.com/stanford-cs224w/predicting-evolution-of-dynamic-graphs-7688eca1daf8">Traffic prediction with graph neural networks</a></h3>
               <p>A GNN that predicts traffic speed across the Los Angeles metro area, plus a tutorial on how to build one.</p>
             </div>
           </article>
           <article>
-            <img src="assets/icons/book.svg" alt="" width="57" height="57">
+            <img src="assets/icons/book.svg" alt="" width="38" height="38">
             <div>
-              <h4><a href="https://cs230.stanford.edu/projects_winter_2021/reports/70709277.pdf">Text generation GAN</a></h4>
+              <h3><a href="https://cs230.stanford.edu/projects_winter_2021/reports/70709277.pdf">Text generation GAN</a></h3>
               <p>A GAN trained to write sentences in the style of a corpus of fiction stories. Recognized as an <strong>Outstanding Project</strong> in Andrew Ng's Deep Learning course at Stanford.</p>
             </div>
           </article>
           <article>
-            <img src="assets/icons/news.svg" alt="" width="57" height="57">
+            <img src="assets/icons/news.svg" alt="" width="38" height="38">
             <div>
-              <h4><a href="https://goofy-toast-98c.notion.site/Polarity-Political-Bias-Detection-in-News-Articles-486cf3e4c6fa43c4aa3528f07e19a86e">Political bias detector</a></h4>
+              <h3><a href="https://goofy-toast-98c.notion.site/Polarity-Political-Bias-Detection-in-News-Articles-486cf3e4c6fa43c4aa3528f07e19a86e">Political bias detector</a></h3>
               <p>A Chrome extension backed by a fine-tuned transformer that flags political bias in the articles you read.</p>
             </div>
           </article>
         </div>
 
-        <h3 class="group">Education</h3>
-        <div class="projects">
+        <h2 class="group">Education</h2>
+        <div class="rows">
           <article>
-            <img src="assets/icons/palm.svg" alt="" width="57" height="57">
+            <img src="assets/icons/palm.svg" alt="" width="38" height="38">
             <div>
-              <h4>Stanford University</h4>
+              <h3>Stanford University</h3>
               <p>M.S. Statistics (Data Science)</p>
-              <p class="made">2020 to 2022</p>
             </div>
+            <p class="when">2020 to 2022</p>
           </article>
           <article>
-            <img src="assets/icons/gates.svg" alt="" width="57" height="57">
+            <img src="assets/icons/gates.svg" alt="" width="38" height="38">
             <div>
-              <h4>Brown University</h4>
+              <h3>Brown University</h3>
               <p>B.S. Applied Mathematics–Economics</p>
               <p>Magna Cum Laude, Phi Beta Kappa</p>
-              <p class="made">2014 to 2018</p>
             </div>
+            <p class="when">2014 to 2018</p>
           </article>
         </div>
       </section>
@@ -154,7 +157,6 @@
       <section id="contact">
         <h2><img class="weave" src="assets/icons/contact.svg" alt="" width="57" height="57">Contact</h2>
         <p>Send me a note here, or find me on <a href="https://www.linkedin.com/in/tassossapalidis">LinkedIn</a> or <a href="https://github.com/tassossapalidis">GitHub</a>.</p>
-        <!-- Set data-endpoint to a form service URL to make this send. -->
         <!-- Web3Forms emails each message to the address its access key was made for. The key is meant to be public. -->
         <form method="post" action="https://api.web3forms.com/submit">
           <input type="hidden" name="access_key" value="2b50f153-1ee8-4849-83e4-8aac097e7dfe">

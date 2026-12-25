@@ -10,5 +10,5 @@ Personal site for Tassos Sapalidis. Plain HTML and CSS, served by GitHub Pages a
 
 ## Credits and licenses
 
-- Fonts, under the SIL Open Font License 1.1 (full texts in `assets/fonts/`): Texturina by The Texturina Project Authors, Chakra Petch by The Chakra Petch Project Authors, Sometype Mono by The Sometype Mono Project Authors.
+- Fonts, under the SIL Open Font License 1.1 (full texts in `assets/fonts/`): Alegreya Sans by The Alegreya Sans Project Authors on the site; on the `assets.html` reference page, Texturina by The Texturina Project Authors, Chakra Petch by The Chakra Petch Project Authors, Sometype Mono by The Sometype Mono Project Authors.
 - All images on the site (rug, motifs, icons, logo) are drawn by `tools/ornament.py`, with no outside image files.

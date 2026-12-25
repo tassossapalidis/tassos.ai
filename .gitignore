@@ -4,3 +4,5 @@ references.html
 # third-party skills, restorable from skills-lock.json
 .claude/skills/
 .DS_Store
+# local design proposals
+mockup/
