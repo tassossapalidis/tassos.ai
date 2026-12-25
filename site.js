@@ -157,7 +157,7 @@
   const form = document.querySelector('form'), status = form.querySelector('.status'), button = form.querySelector('button');
   form.addEventListener('submit', async e => {
     e.preventDefault();
-    if (!form.elements.access_key.value) { status.textContent = "This form can't send yet. Please email me for now."; return; }
+    if (!form.elements.access_key.value) { status.textContent = "This form can't send yet. Please reach me on LinkedIn for now."; return; }
     button.disabled = true;
     status.textContent = 'Sending…';
     try {
@@ -166,7 +166,7 @@
       form.reset();
       status.textContent = 'Your message was sent.';
     } catch {
-      status.textContent = "I couldn't confirm that your message was sent. Your text is still here, so you can try again or email me.";
+      status.textContent = "I couldn't confirm that your message was sent. Your text is still here, so you can try again or reach me on LinkedIn.";
     }
     button.disabled = false;
   });
